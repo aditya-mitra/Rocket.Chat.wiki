@@ -1,6 +1,7 @@
 # Out Of Office Features
 
 Author - [aditya.mitra](https://open.rocket.chat/direct/aditya.mitra)
+
 Mentors - [amol.babu](https://open.rocket.chat/direct/amol.babu) and [asrar](https://open.rocket.chat/direct/asrar)
 
 Project under [Rocket.Chat and Google Summer of Code 2021](https://docs.rocket.chat/contributors/google-summer-of-code/google-summer-of-code-2021#project-ideas)
