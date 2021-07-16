@@ -51,7 +51,7 @@ Although we have tested the current features more than a hundred times, there ca
 
 We will now be working on the other features *(including the Assigning Deputy)* and writing unit tests for continuous integration.
 
-We would love to hear your feedback [here on the current pull request]().
+We would love to hear your feedback [here on the current pull request](https://github.com/RocketChat/Rocket.Chat/pull/22683).
 
 Thanks for reading!
 
